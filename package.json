@@ -1,0 +1,16 @@
+{
+  "name": "playwright-enterprise-starter",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "install:browser": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.3.3"
+  }
+}
